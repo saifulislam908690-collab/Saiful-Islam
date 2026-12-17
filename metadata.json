@@ -1,0 +1,6 @@
+{
+  "name": "TikDownloader — TikTok Video & MP3 Downloader",
+  "description": "Download TikTok videos without watermark in HD MP4, extract original MP3 audio, and save photo slideshows directly from any link.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
